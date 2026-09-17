@@ -1,0 +1,2 @@
+Cite: Amr Galal Abdelraheem Ibrahim, Edson Aparecido Adrano. JEAN: Joint Epigenetic Analysis of Nanopore pipeline for detecting methylation, acetylation, and lactylation. Authorea. October 26, 2025.
+DOI: 10.22541/au.176150718.81665285/v1
